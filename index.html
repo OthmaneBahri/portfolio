@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio d'Othmane Bahri — Étudiant en L3 Informatique à Bordeaux, passionné par le Génie Logiciel, la Cybersécurité et le développement mobile." />
+  <title>Othmane Bahri — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-prompt">~/</span>othmane<span class="cursor">_</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigation principale">
+        <a href="#about" data-i18n="nav_about">Profil</a>
+        <a href="#projects" data-i18n="nav_projects">Projets</a>
+        <a href="#stack" data-i18n="nav_stack">Stack</a>
+        <a href="#journey" data-i18n="nav_journey">Parcours</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="lang-toggle" class="lang-btn" type="button" aria-label="Changer de langue">
+          <span class="lang-active">FR</span> / EN
+        </button>
+        <a class="icon-btn" href="https://github.com/OthmaneBahri" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero container">
+      <div class="status-pill">
+        <span class="pulse-dot"></span>
+        <span data-i18n="hero_badge">L3 Informatique · Bordeaux · Objectif École d'Ingénieur</span>
+      </div>
+
+      <h1 class="hero-title">Othmane <span class="accent">Bahri</span></h1>
+
+      <p class="hero-lead" data-i18n="hero_lead">
+        Étudiant en Licence 3 Informatique à Bordeaux, passionné par le <strong>Génie Logiciel</strong>, la <strong>Cybersécurité</strong> et la conception d'applications fiables — du mobile embarqué jusqu'aux algorithmes optimaux.
+      </p>
+
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary" data-i18n="cta_projects">Découvrir mes projets</a>
+        <a href="#contact" class="btn btn-secondary" data-i18n="cta_contact">Me contacter</a>
+        <a href="https://github.com/OthmaneBahri" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub ↗</a>
+      </div>
+
+      <div class="hero-metrics">
+        <div class="metric-card">
+          <span class="metric-value">L3</span>
+          <span class="metric-label" data-i18n="m_edu">Informatique · Bordeaux</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-value">5+</span>
+          <span class="metric-label" data-i18n="m_proj">Projets open-source</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-value">100%</span>
+          <span class="metric-label" data-i18n="m_priv">Approche Privacy & Clean Code</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-value">FR / EN</span>
+          <span class="metric-label" data-i18n="m_lang">Documentation bilingue</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT (Terminal Card) -->
+    <section id="about" class="section container">
+      <div class="section-head">
+        <span class="section-cmd">&gt; whoami --verbose</span>
+        <h2 data-i18n="about_title">À propos</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="terminal-card">
+          <div class="terminal-bar">
+            <span class="dot red"></span>
+            <span class="dot amber"></span>
+            <span class="dot green"></span>
+            <span class="terminal-title">othmane.config.js</span>
+          </div>
+          <pre class="code-block"><code><span class="kw">const</span> <span class="var">othmane</span> = {
+  <span class="key">name</span>: <span class="str">"Othmane Bahri"</span>,
+  <span class="key">location</span>: <span class="str">"Bordeaux, France"</span>,
+  <span class="key">education</span>: <span class="str">"L3 Informatique"</span>,
+  <span class="key">goal</span>: <span class="str">"École d'Ingénieur (Génie Logiciel & Cybersécurité)"</span>,
+  <span class="key">focus</span>: [<span class="str">"Software Engineering"</span>, <span class="str">"Cybersecurity"</span>, <span class="str">"Mobile & Systems"</span>],
+  <span class="key">building</span>: <span class="str">"AyaFlow — React Native / Expo"</span>,
+  <span class="key">languages</span>: [<span class="str">"Français"</span>, <span class="str">"English"</span>],
+};</code></pre>
+        </div>
+
+        <div class="about-copy">
+          <p data-i18n="about_p1">
+            Curieux et rigoureux, j'aime comprendre les systèmes de bout en bout : concevoir une application mobile sans pistage, écrire du firmware C++ sur microcontrôleur Arduino ou modéliser des algorithmes de théorie des jeux.
+          </p>
+          <p data-i18n="about_p2">
+            Actuellement en <strong>L3 Informatique à Bordeaux</strong>, je prépare mon admission en <strong>École d'Ingénieur</strong> avec l'ambition de me spécialiser en <strong>Génie Logiciel et Cybersécurité</strong>.
+          </p>
+          <div class="focus-tags">
+            <span class="tag">Clean Architecture</span>
+            <span class="tag">Privacy by Design</span>
+            <span class="tag">Security Mindset</span>
+            <span class="tag">Algorithmique</span>
+            <span class="tag">Systèmes Embarqués</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED SPOTLIGHT: AYAFLOW -->
+    <section id="projects" class="section container">
+      <div class="section-head">
+        <span class="section-cmd">&gt; ls -la ./projects</span>
+        <h2 data-i18n="projects_title">Projets sélectionnés</h2>
+      </div>
+
+      <article class="spotlight-card">
+        <div class="spotlight-brand">
+          <img
+            src="https://raw.githubusercontent.com/OthmaneBahri/AyaFlow/main/assets/icon.png"
+            alt="Icône AyaFlow"
+            class="spotlight-icon"
+          />
+          <div>
+            <span class="spotlight-badge" data-i18n="spotlight_badge">Projet Phare · En cours</span>
+            <h3>AyaFlow</h3>
+            <p class="spotlight-sub" data-i18n="spotlight_sub">Lecteur audio du Coran mains-libres · Privacy-First</p>
+          </div>
+        </div>
+
+        <p class="spotlight-desc" data-i18n="spotlight_desc">
+          Application mobile React Native / Expo conçue pour une écoute et une mémorisation mains-libres : diffusion verset par verset en HTTPS (API Quran.com v4 & EveryAyah), contrôles natifs sur écran verrouillé, 7 récitateurs dont Yasser Al-Dosari, signaux haptiques ou sonores configurables à chaque transition de verset, zéro publicité et permissions Android strictement minimales.
+        </p>
+
+        <div class="card-footer">
+          <div class="tech-list">
+            <span>React Native</span>
+            <span>Expo SDK 58</span>
+            <span>expo-audio</span>
+            <span>HTTPS API</span>
+            <span>Privacy-First</span>
+          </div>
+          <a href="https://github.com/OthmaneBahri/AyaFlow" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-i18n="btn_view_repo">Voir le dépôt ↗</a>
+        </div>
+      </article>
+
+      <!-- FILTERABLE PROJECTS GRID -->
+      <div class="filter-bar" role="tablist" aria-label="Filtrer les projets">
+        <button class="filter-btn active" data-filter="all" type="button" data-i18n="f_all">Tous</button>
+        <button class="filter-btn" data-filter="mobile" type="button" data-i18n="f_mobile">Mobile</button>
+        <button class="filter-btn" data-filter="systems" type="button" data-i18n="f_systems">Systèmes & Embarqué</button>
+        <button class="filter-btn" data-filter="web-ai" type="button" data-i18n="f_web">Web & Algorithmes</button>
+      </div>
+
+      <div class="projects-grid">
+        <!-- AyaFlow card (for mobile filter) -->
+        <article class="project-card" data-category="mobile">
+          <div class="project-top">
+            <span class="project-cat">Mobile · Privacy</span>
+            <span class="project-year">2026</span>
+          </div>
+          <h3>AyaFlow</h3>
+          <p data-i18n="p_ayaflow">
+            Application mobile mains-libres en React Native / Expo avec playlist audio native, contrôles sur écran verrouillé, signaux de changement de verset et architecture HTTPS sans pistage.
+          </p>
+          <div class="tech-list">
+            <span>React Native</span>
+            <span>Expo</span>
+            <span>JavaScript</span>
+            <span>REST API</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/OthmaneBahri/AyaFlow" target="_blank" rel="noopener noreferrer">Code GitHub ↗</a>
+          </div>
+        </article>
+
+        <!-- Tape-Taupe -->
+        <article class="project-card" data-category="systems">
+          <div class="project-top">
+            <span class="project-cat">Embedded · Hardware</span>
+            <span class="project-year">2025</span>
+          </div>
+          <h3>Embedded Whac-A-Mole (Tape-Taupe)</h3>
+          <p data-i18n="p_tapetaupe">
+            Borne réflexe électronique sur Arduino Mega 2560 en C++ : 6 boutons arcade pull-down, 6 LEDs, écran LCD I2C, buzzer actif, logique non bloquante via millis() et événements pièges.
+          </p>
+          <div class="tech-list">
+            <span>C++</span>
+            <span>Arduino Mega</span>
+            <span>I2C LCD</span>
+            <span>Electronics</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/OthmaneBahri/Tape-Taupe" target="_blank" rel="noopener noreferrer">Code GitHub ↗</a>
+          </div>
+        </article>
+
+        <!-- Strategic Matchstick Engine -->
+        <article class="project-card" data-category="web-ai">
+          <div class="project-top">
+            <span class="project-cat">Game Theory · AI</span>
+            <span class="project-year">2025</span>
+          </div>
+          <h3>Strategic Matchstick Engine</h3>
+          <p data-i18n="p_nim">
+            Jeu de Nim interactif doté d'une IA optimale basée sur le théorème de Sprague-Grundy (MEX + XOR) avec mémoïsation et animations graphiques Python Turtle.
+          </p>
+          <div class="tech-list">
+            <span>Python</span>
+            <span>Sprague-Grundy</span>
+            <span>Memoization</span>
+            <span>Turtle</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/OthmaneBahri/Strategic-Matchstick-Engine" target="_blank" rel="noopener noreferrer">Code GitHub ↗</a>
+          </div>
+        </article>
+
+        <!-- Terminal RPG Engine -->
+        <article class="project-card" data-category="systems">
+          <div class="project-top">
+            <span class="project-cat">OOP · TUI Engine</span>
+            <span class="project-year">2024</span>
+          </div>
+          <h3>Terminal RPG Engine</h3>
+          <p data-i18n="p_rpg">
+            Moteur Rogue-like complet dans le terminal en Python orienté objet : génération procédurale de donjons, combat au tour par tour, magie, inventaire et système de faim.
+          </p>
+          <div class="tech-list">
+            <span>Python 3</span>
+            <span>OOP</span>
+            <span>ASCII TUI</span>
+            <span>Procedural Gen</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/OthmaneBahri/Terminal-RPG-Engine" target="_blank" rel="noopener noreferrer">Code GitHub ↗</a>
+          </div>
+        </article>
+
+        <!-- Hangman Game -->
+        <article class="project-card" data-category="web-ai">
+          <div class="project-top">
+            <span class="project-cat">Web SPA · Live</span>
+            <span class="project-year">2024</span>
+          </div>
+          <h3>Literature Hangman</h3>
+          <p data-i18n="p_hangman">
+            Application web SPA du Pendu extrayant dynamiquement le vocabulaire des Misérables de Victor Hugo via fetch asynchrone, potence SVG animée et support clavier complet.
+          </p>
+          <div class="tech-list">
+            <span>JavaScript ES6</span>
+            <span>HTML5 / SVG</span>
+            <span>CSS3</span>
+            <span>Async Fetch</span>
+          </div>
+          <div class="project-links">
+            <a href="https://othmanebahri.github.io/Hangman-Game/" target="_blank" rel="noopener noreferrer" class="live-link" data-i18n="btn_play_live">▶ Jouer en ligne</a>
+            <a href="https://github.com/OthmaneBahri/Hangman-Game" target="_blank" rel="noopener noreferrer">Code GitHub ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- STACK -->
+    <section id="stack" class="section container">
+      <div class="section-head">
+        <span class="section-cmd">&gt; stack --list</span>
+        <h2 data-i18n="stack_title">Compétences techniques</h2>
+      </div>
+
+      <div class="stack-grid">
+        <div class="stack-card">
+          <h3 data-i18n="s_lang">Langages</h3>
+          <div class="pill-wrap">
+            <span>Python</span>
+            <span>C / C++</span>
+            <span>JavaScript (ES6+)</span>
+            <span>Java</span>
+            <span>SQL</span>
+            <span>Bash</span>
+          </div>
+        </div>
+
+        <div class="stack-card">
+          <h3 data-i18n="s_app">Mobile & Web</h3>
+          <div class="pill-wrap">
+            <span>React Native</span>
+            <span>Expo</span>
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>REST APIs</span>
+            <span>GitHub Pages</span>
+          </div>
+        </div>
+
+        <div class="stack-card">
+          <h3 data-i18n="s_sys">Systèmes, Embarqué & Cyber</h3>
+          <div class="pill-wrap">
+            <span>Linux</span>
+            <span>Arduino / C++</span>
+            <span>Architecture OOP</span>
+            <span>Algorithmique</span>
+            <span>HTTPS / Privacy by Design</span>
+          </div>
+        </div>
+
+        <div class="stack-card">
+          <h3 data-i18n="s_tools">Outils & Workflow</h3>
+          <div class="pill-wrap">
+            <span>Git & GitHub</span>
+            <span>GitHub Actions</span>
+            <span>VS Code</span>
+            <span>Terminal / CLI</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section id="journey" class="section container">
+      <div class="section-head">
+        <span class="section-cmd">&gt; cat trajectory.log</span>
+        <h2 data-i18n="journey_title">Parcours académique</h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item current">
+          <span class="timeline-date">2026 — Présent</span>
+          <div class="timeline-content">
+            <h3 data-i18n="j1_title">Licence 3 Informatique — Bordeaux</h3>
+            <p data-i18n="j1_desc">
+              Approfondissement en génie logiciel, algorithmique, systèmes, réseaux et sécurité. Préparation active des candidatures en <strong>Écoles d'Ingénieur</strong>.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <span class="timeline-date">2024 — 2025</span>
+          <div class="timeline-content">
+            <h3 data-i18n="j2_title">Licence 2 Informatique</h3>
+            <p data-i18n="j2_desc">
+              Conception orientée objet (Terminal RPG Engine), programmation embarquée C++ sur Arduino Mega (Tape-Taupe) et théorie des jeux / algorithmes optimaux.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <span class="timeline-date">2023 — 2024</span>
+          <div class="timeline-content">
+            <h3 data-i18n="j3_title">Licence 1 Informatique</h3>
+            <p data-i18n="j3_desc">
+              Fondamentaux de la programmation, structures de données, développement web natif (Literature Hangman SPA) et environnement Linux.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section container">
+      <div class="section-head">
+        <span class="section-cmd">&gt; ping othmane --contact</span>
+        <h2 data-i18n="contact_title">Contact</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="contact-lead" data-i18n="contact_lead">
+            Intéressé par mon profil pour une école d'ingénieur, un projet technique ou une opportunité ? Écris-moi directement par e-mail ou retrouve mon code sur GitHub.
+          </p>
+
+          <div class="contact-cards">
+            <div class="contact-box">
+              <div>
+                <span class="contact-label">Email</span>
+                <a href="mailto:bahriothmane06800@gmail.com" class="contact-val">bahriothmane06800@gmail.com</a>
+              </div>
+              <button id="copy-email" type="button" class="copy-btn" data-i18n="btn_copy">Copier</button>
+            </div>
+
+            <div class="contact-box">
+              <div>
+                <span class="contact-label">GitHub</span>
+                <a href="https://github.com/OthmaneBahri" target="_blank" rel="noopener noreferrer" class="contact-val">github.com/OthmaneBahri</a>
+              </div>
+              <a href="https://github.com/OthmaneBahri" target="_blank" rel="noopener noreferrer" class="copy-btn">Ouvrir ↗</a>
+            </div>
+
+            <div class="contact-box">
+              <div>
+                <span class="contact-label" data-i18n="lbl_location">Localisation</span>
+                <span class="contact-val">Bordeaux, France</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form id="contact-form" class="contact-form">
+          <div class="field">
+            <label for="sender-name" data-i18n="f_name">Nom</label>
+            <input id="sender-name" type="text" required placeholder="Votre nom" />
+          </div>
+          <div class="field">
+            <label for="sender-subject" data-i18n="f_subject">Sujet</label>
+            <input id="sender-subject" type="text" required placeholder="École d'ingénieur / Projet / Opportunité" />
+          </div>
+          <div class="field">
+            <label for="sender-message" data-i18n="f_msg">Message</label>
+            <textarea id="sender-message" rows="4" required placeholder="Votre message..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width" data-i18n="f_send">Envoyer via mon client mail ↗</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Othmane Bahri · Bordeaux</span>
+      <span class="footer-note" data-i18n="footer_note">Construit sans tracker · Hébergé sur GitHub Pages</span>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
