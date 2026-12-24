@@ -29,7 +29,9 @@ const TRANSLATIONS = {
     f_all: "Tous",
     f_mobile: "Mobile",
     f_systems: "Systèmes & Embarqué",
-    f_web: "Web & Algorithmes",
+    f_web: "Web, Extensions & IA",
+    p_amacompta:
+      "Extension Chrome / Edge Manifest V3 100 % locale pour la comptabilité e-commerce : nettoyeur CSV anti-injection de formules, collecteur séquentiel de factures PDF avec validation binaire %PDF- et 8 suites de tests Vitest.",
     p_ayaflow:
       "Application mobile mains-libres en React Native / Expo avec playlist audio native, contrôles sur écran verrouillé, signaux de changement de verset et architecture HTTPS sans pistage.",
     p_tapetaupe:
@@ -97,7 +99,9 @@ const TRANSLATIONS = {
     f_all: "All",
     f_mobile: "Mobile",
     f_systems: "Systems & Embedded",
-    f_web: "Web & Algorithms",
+    f_web: "Web, Extensions & AI",
+    p_amacompta:
+      "100% local Chrome / Edge Manifest V3 extension for e-commerce accounting: CSV cleaner with formula-injection protection, sequential PDF invoice collector with binary %PDF- validation, and 8 Vitest test suites.",
     p_ayaflow:
       "Hands-free React Native / Expo mobile app featuring a native audio playlist, lock-screen media controls, configurable verse cues, and a strict HTTPS privacy-first API layer.",
     p_tapetaupe:
